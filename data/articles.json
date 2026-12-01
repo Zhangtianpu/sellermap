@@ -688,6 +688,207 @@
           "url": "https://www.cpsc.gov/Recalls/2024/Pacific-Cycle-Recalls-E-Bikes-Due-to-Fire-Hazard"
         }
       ]
+    },
+    {
+      "slug": "ebike-b2b-product-page-content",
+      "contentType": "marketing",
+      "category": {
+        "zh": "电动自行车 B2B · 内容营销",
+        "en": "E-bike B2B · Content marketing"
+      },
+      "primaryUrl": "https://developers.google.com/search/docs/appearance/structured-data/product",
+      "publishedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "title": {
+        "zh": "电动自行车 B2B 产品页怎么写：让经销商更快选型，也让询盘更有效",
+        "en": "How to build e-bike B2B product pages that help dealers choose and qualify enquiries"
+      },
+      "summary": {
+        "zh": "结合 Google、Schema.org、W3C 和英国出口指导，把电动自行车产品页拆成型号身份、可比较规格、真实图片、证据资料、询盘字段与技术 SEO 六个模块，并给出一周可执行的改版实验。",
+        "en": "Using guidance from Google, Schema.org, W3C and UK export resources, this guide turns an e-bike product page into six practical modules: model identity, comparable specifications, useful images, evidence, enquiry fields and technical SEO, followed by a one-week improvement experiment."
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "先说结论：产品页不是电子画册，而是选型界面",
+            "en": "The core idea: a product page is a selection interface, not a digital brochure"
+          },
+          "paragraphs": {
+            "zh": [
+              "电动自行车 B2B 买家打开产品页时，通常需要先判断三个问题：这是不是适合其市场和渠道的车型，关键配置能否比较，下一步询盘需要准备什么。如果页面只有场景图、形容词和一个通用联系按钮，销售团队得到的往往是缺少国家、用途、数量和交付时间的低信息询盘。",
+              "本文提出的六模块框架是基于官方网页与数据规范整理出的编辑建议，不是 Google 排名保证，也不是统一行业标准。目标是让页面上的型号、规格、图片、资料和询盘字段使用同一套可核验信息，减少买家与销售之间的重复确认。"
+            ],
+            "en": [
+              "When a B2B buyer opens an e-bike product page, three questions usually come first: does this model fit the market and channel, can its important specifications be compared, and what information is needed for the next enquiry? If the page contains only lifestyle images, adjectives and a generic contact button, the sales team often receives enquiries with no country, use case, volume or delivery timing.",
+              "The six-module framework below is an editorial recommendation derived from official web and data guidance. It is not a Google ranking guarantee or a universal industry standard. Its purpose is to keep model identity, specifications, images, evidence and enquiry fields aligned so that buyers and sales teams repeat fewer questions."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "模块一：先锁定型号身份，再谈卖点",
+            "en": "Module 1: establish model identity before selling benefits"
+          },
+          "paragraphs": {
+            "zh": [
+              "页面首屏应让买家看懂品牌、车型名称、内部型号或 SKU、车辆类型、主要用途、目标市场版本和当前配置日期。同一外观如果存在不同电机、车架、电池或法规版本，应明确哪些是可选项、哪些构成独立变体，避免一个页面把互不兼容的参数混成所谓“最高配置”。",
+              "Google 将无法直接购买的产品页与可直接购买的商家页面区分为不同的产品结构化数据场景；Schema.org 还提供 ProductModel，用于描述制造商的型号或规格页。对以询盘为主的 B2B 页面，更稳妥的做法是准确表达产品身份和页面真实提供的信息，不虚构价格、库存、评分或可购买状态。结构化数据只能帮助机器理解页面，不能替代页面上买家可见的规格，也不保证搜索结果一定增强展示。"
+            ],
+            "en": [
+              "Above the fold, buyers should be able to identify the brand, product name, internal model or SKU, vehicle type, main use case, target-market version and configuration date. If the same appearance is offered with different motors, frames, batteries or regulatory versions, show which items are options and which create separate variants instead of combining incompatible values into a single “maximum specification.”",
+              "Google distinguishes product pages where visitors cannot buy directly from merchant pages where they can, while Schema.org provides ProductModel for a manufacturer's model or specification page. For an enquiry-led B2B page, represent the real product identity and information on the page rather than inventing price, stock, ratings or purchase status. Structured data may help machines understand a page, but it cannot replace buyer-visible specifications and does not guarantee an enhanced search result."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/ebike-b2b-product-page-content/google-product-structured-data.png",
+            "sourceUrl": "https://developers.google.com/search/docs/appearance/structured-data/product",
+            "alt": {
+              "zh": "Google Search Central 产品结构化数据文档中关于产品摘要和商家列表的说明",
+              "en": "Google Search Central product structured data guidance describing product snippets and merchant listings"
+            },
+            "caption": {
+              "zh": "真实网页截图：Google 将不能直接购买的产品页与可购买的商家页面区分为不同结构化数据场景。",
+              "en": "Live webpage screenshot: Google distinguishes product pages without direct purchase from merchant pages where customers can buy."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "模块二：把规格写成可比较、可追溯的数据",
+            "en": "Module 2: make specifications comparable and traceable"
+          },
+          "paragraphs": {
+            "zh": [
+              "建议把规格分成六组：整车与用途、车架与尺寸、电驱系统、电池与充电、关键部件、包装与商业条件。至少写明整车型号、车架尺寸与材料、整车重量及测试配置、建议载荷、电机位置与连续额定功率、助力速度、电池电压和额定容量、充电器输入输出、制动、轮胎、变速、包装尺寸、装柜参考、MOQ、可定制项和目标市场。",
+              "数字必须带单位与测试条件。续航不要只写一个最大值，应说明骑手重量、助力档位、速度、温度、路线、胎压和电池状态，或明确它只是特定条件下的测试结果。重量、载荷和包装数据同样要注明所对应的车架尺寸、电池和附件。无法确认的数据应标为待确认，而不是使用模糊区间填满表格。",
+              "页面底部保留配置版本号和更新日期，并让销售报价单引用同一个型号与版本。这样当电机、电池、制动或包装发生变更时，团队能够判断页面、PDF、样品和报价是否需要同步更新。"
+            ],
+            "en": [
+              "Group specifications into six areas: complete bicycle and use case, frame and dimensions, drive system, battery and charging, safety-critical components, and packaging plus commercial terms. At minimum, consider the model, frame size and material, bicycle weight with tested configuration, recommended payload, motor position and continuous rated power, assistance speed, battery voltage and rated capacity, charger input and output, brakes, tyres, drivetrain, carton dimensions, container-loading reference, MOQ, customisation options and target market.",
+              "Every number needs a unit and relevant test conditions. Do not publish one maximum range without stating rider weight, assistance mode, speed, temperature, route, tyre pressure and battery condition, or making clear that it is a result under defined conditions. Weight, payload and packaging data should likewise identify the frame size, battery and accessories. Mark unconfirmed fields as pending instead of filling a table with vague ranges.",
+              "Keep a configuration revision and update date at the bottom of the page, and make quotations cite the same model and revision. When a motor, battery, brake or package changes, the team can then decide whether the page, PDF, sample and quotation all need updating."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "模块三：每张图片都回答一个采购问题",
+            "en": "Module 3: make every image answer a buying question"
+          },
+          "paragraphs": {
+            "zh": [
+              "一套实用的产品图可以覆盖：左右侧整车、骑行或载货姿态、车架与焊接细节、电池安装与拆卸、显示器和控制器、制动与传动、充电器与接口、折叠或包装状态。图片说明应写清所示车型、配置和视角；如果照片中的部件是选配件，也应明确标注。不要把关键规格只做进图片，否则复制、翻译、无障碍访问和搜索理解都会变差。",
+              "W3C 将图片按信息用途区分：信息型图片需要传达关键内容的简短替代文本；纯装饰图片可使用空替代文本；作为按钮或链接的功能型图片应描述其功能。产品图的 alt 文本可以写“城市通勤电助力自行车左侧视图，展示中置电机与可拆卸下管电池”，而不是堆叠“best electric bike wholesale factory”等关键词。",
+              "照片也需要版本管理。样车换了前叉、制动器或电池外壳后，应重新判断旧图是否仍代表当前报价配置。真实、准确的照片比更多照片更重要；英国出口指导同样提醒，图片和产品描述的质量与诚实程度会影响线上销售。"
+            ],
+            "en": [
+              "A useful image set can cover left and right bicycle profiles, riding or cargo posture, frame and weld details, battery installation and removal, display and controls, brakes and drivetrain, charger and connector, and folded or packaged condition. Captions should identify the model, configuration and viewpoint, and mark optional components clearly. Do not put critical specifications only inside images, because that weakens copying, translation, accessibility and machine understanding.",
+              "W3C separates images by purpose: informative images need a short text alternative that conveys the essential information; purely decorative images can use an empty alternative; and functional images used as links or buttons should describe the function. A useful product alt might be “left-side view of a city e-bike showing a mid-drive motor and removable down-tube battery,” rather than a string of phrases such as “best electric bike wholesale factory.”",
+              "Images also need revision control. If a sample changes its fork, brakes or battery enclosure, decide whether older photographs still represent the quoted configuration. Accurate photographs matter more than a larger gallery; UK export guidance likewise notes that the quality and honesty of product images and descriptions matter online."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/ebike-b2b-product-page-content/w3c-image-alt-guidance.png",
+            "sourceUrl": "https://www.w3.org/WAI/tutorials/images/",
+            "alt": {
+              "zh": "W3C WAI 图片教程区分信息型、装饰型和功能型图片的官方页面",
+              "en": "W3C WAI Images Tutorial distinguishing informative, decorative and functional images"
+            },
+            "caption": {
+              "zh": "真实网页截图：W3C 根据图片在页面中的用途说明不同的替代文本写法。",
+              "en": "Live webpage screenshot: W3C explains different text alternatives according to an image's purpose on the page."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "模块四：把证据放在卖点旁边，而不是藏在聊天记录里",
+            "en": "Module 4: place evidence beside claims instead of hiding it in chat"
+          },
+          "paragraphs": {
+            "zh": [
+              "对续航、载荷、防水、制动、充电时间、材料和目标市场适用性等陈述，应在页面上区分“规格”“测试结果”“可选配置”和“待项目确认”。可以提供经过脱敏的规格书目录、测试条件摘要、说明书版本、包装信息和可申请的资料清单，但不要公开供应商机密、个人信息或完整受限报告。",
+              "证书或报告描述要写明对象和范围，例如对应整车、电池包、充电器还是某个部件，以及对应哪个型号和版本。不要用一张部件报告概括整车，也不要在无法核验时写“全球认证”“适用于所有欧洲国家”或“零维护”。涉及法规与安全的结论仍需由目标市场进口商、实验室或合格专业人员对具体 SKU 复核。"
+            ],
+            "en": [
+              "For claims about range, payload, water resistance, braking, charging time, materials or target-market suitability, distinguish specifications, test results, optional configurations and items requiring project confirmation. A page can offer a redacted document index, summary of test conditions, manual revision, packaging information and a list of evidence available on request, without exposing supplier confidential information, personal data or complete restricted reports.",
+              "Describe the object and scope of any certificate or report—for example whether it covers the complete bicycle, battery pack, charger or one component, and which model and revision it matches. Do not use a component report to represent the complete bicycle, and avoid unverifiable phrases such as “globally certified,” “suitable for every European country” or “maintenance free.” The importer, laboratory or other qualified professional in the target market should still review regulatory and safety conclusions for the exact SKU."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "模块五：让询盘表单完成第一次资格判断",
+            "en": "Module 5: let the enquiry form perform the first qualification step"
+          },
+          "paragraphs": {
+            "zh": [
+              "产品页的主要按钮应说明下一步，例如“索取经销商规格与报价”或“确认该车型的市场版本”，而不是只有“联系我们”。表单优先收集公司、国家或销售区域、业务类型、感兴趣型号、预计首单数量、年销量区间、目标交期、销售渠道、目标市场要求和定制需求；自由文本用于补充，而不是代替关键字段。",
+              "不要把第一步做成尽调问卷。建议先用八到十个字段判断是否值得由销售继续，再在回复中索取更详细资料。自动回复应重述买家选择的型号和信息、说明预计响应时间，并列出下一步可能需要的资料。团队可给每个询盘标记“信息完整、需补充、不匹配或升级评估”，避免所有邮件都进入同一跟进节奏。"
+            ],
+            "en": [
+              "The primary button should explain the next step, such as “Request dealer specifications and quotation” or “Confirm the market version of this model,” instead of only saying “Contact us.” Prioritise company, country or territory, business type, model of interest, expected first order, annual volume range, desired delivery timing, sales channel, target-market requirements and customisation needs. Use free text for context, not as a substitute for essential fields.",
+              "Do not turn the first step into a due-diligence questionnaire. Eight to ten fields can establish whether a sales follow-up is worthwhile, with more detailed evidence requested in the reply. The automatic response should restate the chosen model and submitted information, give an expected response time and list likely next-step documents. Classify enquiries as information complete, more information required, not aligned or escalation required instead of putting every email into the same follow-up sequence."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "模块六：技术 SEO 服务页面理解，不替代内容",
+            "en": "Module 6: technical SEO supports understanding; it does not replace content"
+          },
+          "paragraphs": {
+            "zh": [
+              "每个重要型号应有可访问的稳定 URL、独立标题和描述，并从分类页或相关文章通过普通带 href 的链接进入。Google 的链接指南说明，可抓取链接和有上下文的描述性锚文本有助于发现与理解页面；因此“查看城市通勤车型规格”通常比多个“了解更多”更清楚。页面也应进入站点地图，但站点地图不能保证收录或排名。",
+              "结构化数据应与页面可见内容保持一致。询盘型单品页可研究 Product 或 ProductModel 及适用的产品摘要要求；真正支持直接购买的页面再评估商家列表、价格、库存、运输和退货信息。实施后使用 Rich Results Test 和 Search Console 检查解析与索引，不要通过虚构 offers、aggregateRating 或 review 来消除警告。"
+            ],
+            "en": [
+              "Give each important model a public, stable URL with its own title and description, and link to it from category pages or relevant articles using ordinary links with an href. Google's link guidance says crawlable links and contextual, descriptive anchor text help discovery and understanding, so “View city commuter model specifications” is usually clearer than several “Learn more” links. Include product URLs in a sitemap as well, while recognising that a sitemap does not guarantee indexing or rankings.",
+              "Structured data should match visible page content. An enquiry-led single-product page can evaluate Product or ProductModel and the applicable product-snippet requirements; a page that genuinely supports direct purchase can separately assess merchant listings, price, availability, shipping and returns. After implementation, use Rich Results Test and Search Console to check parsing and indexing, and never invent offers, aggregate ratings or reviews merely to remove a warning."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "一周改版实验：用有效询盘率判断是否变好",
+            "en": "A one-week improvement experiment: judge success by qualified enquiries"
+          },
+          "paragraphs": {
+            "zh": [
+              "第一天选择一个访问量或询盘量较高的车型并固定当前数据；第二天完成型号与规格矩阵；第三天整理六到八张与当前配置一致的图片和替代文本；第四天补充证据目录与版本号；第五天重做询盘按钮和字段；第六天添加内部链接、元数据和与可见内容一致的结构化数据；第七天在桌面与手机端检查页面、表单、下载和邮件通知。",
+              "至少连续观察四周，记录产品页访问、到达询盘按钮的比例、表单开始率、表单完成率、资料下载率、有效询盘率、首次回复时间和需要反复追问的平均字段数。有效询盘应先定义，例如包含公司、国家、渠道、明确型号和大致数量。访问量增加但有效询盘率下降，不应直接判定改版成功。一次只改一个主要模块，才能判断哪项变化真正减少了销售摩擦。"
+            ],
+            "en": [
+              "On day one, choose one model with meaningful traffic or enquiries and record the current baseline. On day two, complete the identity and specification matrix. Day three covers six to eight configuration-accurate images and text alternatives; day four adds the evidence index and revision; day five rebuilds the enquiry button and fields; day six adds internal links, metadata and structured data consistent with visible content; and day seven tests the page, form, downloads and email notification on desktop and mobile.",
+              "Observe for at least four weeks and track product-page visits, reach to the enquiry button, form starts, form completions, document downloads, qualified-enquiry rate, first-response time and the average number of missing fields that sales must ask again. Define a qualified enquiry first—for example, one containing company, country, channel, a specific model and approximate volume. More visits with a lower qualified-enquiry rate do not automatically mean success. Change one major module at a time so the team can identify what actually reduced sales friction."
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Search Central — Introduction to Product structured data",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/product"
+        },
+        {
+          "label": "Google Search Central — Link best practices for Google",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+        },
+        {
+          "label": "Schema.org — ProductModel",
+          "url": "https://schema.org/ProductModel"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative — Images Tutorial",
+          "url": "https://www.w3.org/WAI/tutorials/images/"
+        },
+        {
+          "label": "UK Department for Business and Trade — How to use e-commerce as a route to market",
+          "url": "https://www.business.gov.uk/export-from-uk/learn/categories/prepare-sell-new-country/routes-to-market/international-e-commerce/"
+        }
+      ]
     }
   ]
 }
