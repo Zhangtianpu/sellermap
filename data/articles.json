@@ -889,6 +889,187 @@
           "url": "https://www.business.gov.uk/export-from-uk/learn/categories/prepare-sell-new-country/routes-to-market/international-e-commerce/"
         }
       ]
+    },
+    {
+      "slug": "export-quotation-payment-terms",
+      "contentType": "soho",
+      "category": {
+        "zh": "外贸 SOHO · 报价与收款",
+        "en": "Foreign trade SOHO · Quotation and payment"
+      },
+      "primaryUrl": "https://www.trade.gov/pro-forma-invoice",
+      "publishedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
+      "title": {
+        "zh": "出口报价不是一张价格表：电动车贸易商如何写清价格、交付与付款条件",
+        "en": "An export quotation is more than a price list: defining price, delivery and payment for e-bike deals"
+      },
+      "summary": {
+        "zh": "结合美国国际贸易管理局、ICC 与英国政府出口指导，把电动自行车出口报价拆成产品版本、价格边界、Incoterms、付款方式、文件一致性和版本控制六部分，并给出可直接执行的审核清单。",
+        "en": "Using guidance from the U.S. International Trade Administration, ICC and the UK government, this article turns an e-bike export quotation into six controllable parts: product revision, price boundary, Incoterms, payment method, document consistency and version control."
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "先说结论：报价的任务是消除交易边界里的空白",
+            "en": "The core idea: a quotation should remove gaps from the transaction boundary"
+          },
+          "paragraphs": {
+            "zh": [
+              "电动自行车出口报价不能只回答“每辆多少钱”。买家真正需要判断的是：价格对应哪个型号与配置、包含哪些费用、货物在何处交付、风险在何时转移、何时付款、哪些文件触发付款，以及报价在多长时间内有效。任何一项留白，都可能在订单确认、生产、订舱或清关时变成重新议价。",
+              "美国国际贸易管理局将形式发票描述为发票格式的报价，并列出买卖双方、产品、单价与总价、重量尺寸、贸易术语及交付点、付款条件、预计出货日期和有效期等字段。对电动车贸易商而言，更实用的做法是把报价当作一份可追溯的交易方案，而不是把产品目录复制到 PDF 后追加一个总价。"
+            ],
+            "en": [
+              "An e-bike export quotation cannot answer only “how much per bicycle?” A buyer also needs to know which model and configuration the price covers, what costs are included, where delivery occurs, when risk transfers, when payment is due, which documents trigger payment and how long the offer remains valid. Any blank can become a renegotiation during order confirmation, production, booking or customs clearance.",
+              "The U.S. International Trade Administration describes a pro forma invoice as a quotation in invoice format and lists fields such as seller and buyer, items, unit and extended prices, weights and dimensions, the Incoterm and delivery point, payment terms, estimated shipping date and validity. For e-bike traders, the practical implication is to treat the quotation as a traceable transaction design rather than a catalogue copied into a PDF with a total added at the end."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第一层：先锁定产品版本，再计算价格",
+            "en": "Layer 1: lock the product revision before calculating price"
+          },
+          "paragraphs": {
+            "zh": [
+              "报价首行应指向唯一的整车型号、配置版本和日期。至少列明车架尺寸与材料、电机位置和连续额定功率、电池电压与额定容量、充电器、制动、传动、轮胎、随车附件、包装方式、颜色及目标市场版本。选配件必须单列，不要把多个互斥配置写成一个“最高参数”。",
+              "数量阶梯也要绑定同一配置与包装假设。报价中的型号、BOM 版本、样车、产品页和后续订单确认应能相互对应；如果电池包、充电器、制动器或包装发生变化，应重新确认成本、合规资料、交期和图片，而不是沿用旧报价编号。无法核实的续航、载荷、装柜数或认证结论应标为待确认，不能为了填满表格而估算。"
+            ],
+            "en": [
+              "The first line of the quotation should identify one bicycle model, configuration revision and date. At minimum, specify frame size and material, motor position and continuous rated power, battery voltage and rated capacity, charger, brakes, drivetrain, tyres, included accessories, packaging, colour and target-market version. List options separately instead of combining mutually exclusive configurations into one “maximum specification.”",
+              "Quantity tiers must use the same configuration and packaging assumptions. The model, BOM revision, sample, product page and later order confirmation should correspond. If the battery pack, charger, brakes or packaging change, review cost, evidence, lead time and images instead of reusing an old quotation number. Mark unverified range, payload, loading quantity or certification conclusions as pending rather than estimating values to complete a table."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第二层：Incoterms 要写规则、地点和版本",
+            "en": "Layer 2: state the Incoterms rule, named place and edition"
+          },
+          "paragraphs": {
+            "zh": [
+              "只写 FOB、CIF 或 DDP 不足以形成清楚的交付边界。报价应写成“规则 + 具体地点或港口 + Incoterms® 2020”，并在内部成本表中把出口包装、国内运输、报关、装卸、主运费、保险、目的港费用、进口清关、关税与末端配送逐项分配。ICC 说明，Incoterms 规则用于划分买卖双方的责任、风险和成本，但不会改变关税税率或海关程序。",
+              "尤其要避免把付费地点误当成风险转移地点，或把含运费的价格自动理解为卖方承担全程风险。最终使用哪一规则，应结合运输方式、货权文件、目的国进口能力、保险安排和买卖双方实际可控制的环节，由物流、财务及合格专业人员共同确认。"
+            ],
+            "en": [
+              "Writing only FOB, CIF or DDP does not create a clear delivery boundary. State “rule + specific named place or port + Incoterms® 2020,” then allocate export packing, inland transport, export clearance, handling, main carriage, insurance, destination charges, import clearance, tariffs and final delivery in the internal cost sheet. ICC explains that the rules allocate responsibilities, risks and costs between seller and buyer; they do not change tariff rates or customs procedures.",
+              "In particular, do not assume that the place to which carriage is paid is always the place where risk transfers, or that a freight-inclusive price automatically leaves the seller with risk for the whole journey. The final rule should reflect the mode of transport, title documents, destination-country import capability, insurance and the steps each party can actually control, with logistics, finance and qualified advisers involved as appropriate."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/export-quotation-payment-terms/icc-incoterms-tariff-1.png",
+            "sourceUrl": "https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf",
+            "alt": {
+              "zh": "ICC 关于使用 Incoterms 2020 管理国际贸易关税风险的官方指导文件首页",
+              "en": "First page of ICC guidance on using Incoterms 2020 to manage tariff risk in international trade"
+            },
+            "caption": {
+              "zh": "真实文件截图：ICC 强调 Incoterms 用于明确关税成本与责任，并支持跨境合同的定价和风险管理。",
+              "en": "Official-document screenshot: ICC highlights allocation of tariff costs and responsibilities as part of pricing and risk management in cross-border contracts."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "第三层：把报价价款和买方落地成本分开",
+            "en": "Layer 3: separate the quoted amount from the buyer's landed-cost estimate"
+          },
+          "paragraphs": {
+            "zh": [
+              "报价可以分成三栏：产品与包装成本、卖方按约定术语承担的交付成本、明确排除或仅供估算的买方成本。币种、单价、数量、折扣、总价和税费状态要逐项写清；海运费、保险、汇率或原材料价格若只能在短期内锁定，应给出各自的有效期和重新确认触发条件。",
+              "ICC 2025 年指导文件列出的关税责任表显示，在其分析范围内，DDP 由卖方承担进口清关和关税，而其他列出的规则由买方承担进口负担。这个表不能代替具体合同和目的国核验，但它提醒报价团队：任何“到门价”都要先确认卖方能否合法、准确地完成进口申报、税费支付和当地交付。不要把税率估算写成保证，也不要用一个总价隐藏目的港可能发生的费用。"
+            ],
+            "en": [
+              "A quotation can use three columns: product and export-packing cost, delivery costs borne by the seller under the chosen rule, and buyer costs that are excluded or estimated only. State currency, unit price, quantity, discount, total and tax status explicitly. If freight, insurance, exchange rates or material prices can be held only briefly, give each its own validity and re-confirmation trigger.",
+              "ICC's 2025 guidance table shows DDP assigning import clearance and tariffs to the seller, while the other listed rules place the import burden on the buyer. The table does not replace a specific contract or destination-country review, but it gives quotation teams an important test: before offering a delivered price, confirm that the seller can lawfully and accurately handle import declarations, taxes and local delivery. Never present a tariff estimate as a guarantee or use one total to hide possible destination charges."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/export-quotation-payment-terms/icc-incoterms-tariff-2.png",
+            "sourceUrl": "https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf#page=2",
+            "alt": {
+              "zh": "ICC 指导文件中 Incoterms 规则对应出口清关、进口清关和关税承担方的表格",
+              "en": "ICC guidance table showing export clearance, import clearance and tariff responsibility by Incoterms rule"
+            },
+            "caption": {
+              "zh": "真实文件截图：ICC 的规则对照表显示不同 Incoterms 下进口清关与关税责任的差异。",
+              "en": "Official-document screenshot: ICC's comparison shows how import clearance and tariff responsibility differ across Incoterms rules."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "第四层：付款方式要与客户和文件风险匹配",
+            "en": "Layer 4: match the payment method to buyer and documentary risk"
+          },
+          "paragraphs": {
+            "zh": [
+              "现金预付、信用证、跟单托收和赊账不是从“安全”到“危险”的固定答案，而是对买卖双方现金流、信用、国家风险、单据能力和议价地位的不同分配。美国国际贸易管理局指出，预付对出口商风险较低但对买方吸引力较弱；信用证依赖严格相符的单据；跟单托收中的银行主要负责传递文件和收款，并不保证付款；赊账则需要信用调查、保险或其他风险缓释。",
+              "报价不能只写“30% deposit”或“L/C”。应列明付款工具、币种、金额或比例、到期节点、触发单据、银行费用承担、逾期处理和放货条件。对信用证，在接受订单前让熟悉单证的银行或专业人员审阅草案，并确认产品描述、日期、运输条件和所需文件能够实际满足。对新买家，不应仅凭公司网站或聊天记录放宽条件；对长期买家，也不应把历史准时付款当作永久信用保证。"
+            ],
+            "en": [
+              "Cash in advance, letters of credit, documentary collections and open account are not a universal ladder from “safe” to “unsafe.” They distribute cash-flow, credit, country, documentary and bargaining risks differently. The U.S. International Trade Administration notes that advance payment reduces exporter risk but is less attractive to buyers; letters of credit depend on complying documents; banks in documentary collections mainly transmit documents and collect, without guaranteeing payment; and open-account sales may require credit checks, insurance or other mitigation.",
+              "Do not write only “30% deposit” or “L/C.” Define the instrument, currency, amount or percentage, due milestone, triggering documents, bank-charge allocation, overdue handling and release condition. For a letter of credit, ask a bank or documentary professional to review the draft before accepting the order, and confirm that product descriptions, dates, shipment conditions and required documents can actually be met. Do not relax terms for a new buyer based only on a website or chat history, and do not treat a long-standing buyer's past punctuality as a permanent credit guarantee."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第五层：让形式发票、订单和出货文件说同一件事",
+            "en": "Layer 5: make the pro forma, order and shipping documents tell the same story"
+          },
+          "paragraphs": {
+            "zh": [
+              "报价获确认后，把它转成带唯一编号和修订号的形式发票或订单确认。逐项核对买卖双方名称与地址、型号与描述、数量、价格、币种、贸易术语和交付点、付款条件、包装重量尺寸、原产地、预计出货日期与有效期。英国政府出口指导同样强调，商业单据之间的买方名称、产品描述、价格、币种、Incoterms 和付款条件应保持一致。",
+              "后续商业发票、装箱单、提单或运单、原产地文件及付款单据都应引用相同交易身份。任何修改都通过新修订版留痕，并要求相关方书面确认；不要在聊天工具中口头改变电池、数量、交期或付款节点，却继续使用旧版形式发票。涉及目的国强制文件、税务、合规或银行要求时，应由进口商、货代、银行或合格专业人员核验。"
+            ],
+            "en": [
+              "Once accepted, convert the quotation into a pro forma invoice or order confirmation with a unique number and revision. Check seller and buyer names and addresses, model and description, quantity, price, currency, Incoterms rule and delivery point, payment terms, packed weight and dimensions, origin, estimated shipment date and validity. UK government export guidance likewise stresses consistency of buyer identity, product description, price, currency, Incoterms and payment terms across commercial documents.",
+              "The commercial invoice, packing list, bill of lading or waybill, origin document and payment documents should all reference the same transaction identity. Record every change in a new revision and obtain written agreement; do not alter battery, quantity, delivery or payment milestones in chat while keeping an old pro forma invoice in circulation. The importer, forwarder, bank or another qualified professional should verify destination-country mandatory documents, tax, compliance and banking requirements."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "一页审核清单：发出报价前检查 18 项",
+            "en": "One-page review: 18 checks before sending the quotation"
+          },
+          "paragraphs": {
+            "zh": [
+              "产品：型号唯一、配置版本明确、选配件单列、数量阶梯一致。价格：币种明确、单价与总价可复算、费用包含与排除项清楚、有效期和重新报价触发条件已写。交付：Incoterms 规则、具体地点和版本完整，包装、交期、风险转移与保险安排已核对。付款：工具、比例或金额、节点、单据、银行费用和放货条件明确。文件：买卖双方信息一致，报价编号和修订号唯一，形式发票与订单字段一致，后续变更有书面记录。",
+              "团队可以每月跟踪五个指标：从有效询盘到首份完整报价的时间、因信息缺失退回报价的比例、报价修订次数、报价到订单转化率、订单确认后因条款不清发生的异常数。先连续记录四周再改模板；如果报价速度提高但修订和异常同时增加，说明团队只是更快地发送了不完整信息。本文是通用流程建议，不构成法律、税务、银行、合规或保险意见。"
+            ],
+            "en": [
+              "Product: one model identity, clear revision, separate options and consistent quantity tiers. Price: stated currency, recalculable unit and total values, clear inclusions and exclusions, plus validity and re-quotation triggers. Delivery: complete Incoterms rule, named place and edition, with packaging, lead time, risk transfer and insurance checked. Payment: instrument, amount or percentage, milestone, documents, bank charges and release condition. Documents: consistent party details, unique quotation and revision, aligned pro forma and order fields, and a written record of changes.",
+              "Track five measures monthly: time from a qualified enquiry to the first complete quotation, percentage returned for missing information, number of revisions, quotation-to-order conversion, and post-confirmation exceptions caused by unclear terms. Record a four-week baseline before changing the template. If quotations become faster while revisions and exceptions rise, the team is only sending incomplete information sooner. This article is general process guidance, not legal, tax, banking, compliance or insurance advice."
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "U.S. International Trade Administration — Pro Forma Invoice",
+          "url": "https://www.trade.gov/pro-forma-invoice"
+        },
+        {
+          "label": "U.S. International Trade Administration — Trade Finance Guide",
+          "url": "https://www.trade.gov/report/trade-finance-guide"
+        },
+        {
+          "label": "International Chamber of Commerce — Incoterms® 2020",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+        },
+        {
+          "label": "International Chamber of Commerce — Using the Incoterms® 2020 Rules to Manage Tariff Risk",
+          "url": "https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf"
+        },
+        {
+          "label": "UK Department for Business and Trade — How to create a commercial invoice for export",
+          "url": "https://www.business.gov.uk/export-from-uk/learn/categories/funding-financing-and-getting-paid/get-paid/how-create-export-invoice/"
+        }
+      ]
     }
   ]
 }
