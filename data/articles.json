@@ -1070,6 +1070,203 @@
           "url": "https://www.business.gov.uk/export-from-uk/learn/categories/funding-financing-and-getting-paid/get-paid/how-create-export-invoice/"
         }
       ]
+    },
+    {
+      "slug": "eu-ebike-battery-passport-2027",
+      "contentType": "compliance",
+      "category": {
+        "zh": "电动自行车 B2B · 欧盟电池合规",
+        "en": "E-bike B2B · EU battery compliance"
+      },
+      "primaryUrl": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en",
+      "publishedAt": "2026-12-06",
+      "verifiedAt": "2026-12-06",
+      "title": {
+        "zh": "2027 欧盟电动自行车电池护照：贸易商现在要准备的 6 组数据",
+        "en": "EU e-bike battery passports in 2027: six data groups traders should prepare now"
+      },
+      "summary": {
+        "zh": "依据欧盟《电池法规》现行文本、欧盟委员会 2026 FAQ 与可更换性指南，以及 BatteryPass-Ready 最新实施资料，梳理电动自行车 LMT 电池护照的适用时间、责任主体、数据分层、二维码、供应商协作和售后备件准备。",
+        "en": "Based on the current EU Batteries Regulation, the Commission's 2026 FAQ and replaceability guidance, and current BatteryPass-Ready implementation resources, this guide maps the timing, responsible operator, data layers, QR code, supplier collaboration and spare-parts work for e-bike LMT battery passports."
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "先说结论：这不是给电池贴一个二维码就结束",
+            "en": "The core idea: this is not finished by adding a QR code"
+          },
+          "paragraphs": {
+            "zh": [
+              "根据欧盟《电池法规》现行合并文本，自 2027 年 2 月 18 日起，每个投放欧盟市场或投入使用的轻型交通工具电池（LMT battery）都应有电子记录，即电池护照。法规把 LMT 定义覆盖到电动自行车、滑板车等轻型轮式交通工具使用的密封电池；因此，面向欧盟销售电助力自行车的制造商、进口商和贸易团队不能只把它当作电芯供应商的 IT 项目。",
+              "同日起，所有电池还要按法规要求以二维码提供相应信息；对 LMT 电池，该二维码连接到电池护照。真正困难的部分是把一个实体电池、唯一标识、型号数据、单体或批次数据、合规文件、性能信息和后续状态更新持续对应起来。本文是面向业务准备的通用框架，不代替针对具体型号、经营者角色和成员国执行要求的法律或合规意见。"
+            ],
+            "en": [
+              "Under the current consolidated EU Batteries Regulation, from 18 February 2027 each light means of transport battery placed on the EU market or put into service must have an electronic record—a battery passport. The LMT category covers sealed batteries used specifically for light wheeled vehicles such as e-bikes and scooters, so manufacturers, importers and trading teams serving the EU cannot treat this only as a cell supplier's IT project.",
+              "From the same date, batteries must also provide the applicable information through a QR code; for an LMT battery, that code links to the battery passport. The difficult work is maintaining the relationship between one physical battery, its unique identifier, model data, unit or batch data, conformity evidence, performance information and later status updates. This article is a general preparation framework, not legal or conformity advice for a specific model, operator role or Member State."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第一组：先建立电池、车型和责任经营者的身份关系",
+            "en": "Group 1: map the battery, bicycle and responsible economic operator"
+          },
+          "paragraphs": {
+            "zh": [
+              "为每个电池型号建立唯一主数据：制造商、制造地点、制造日期、类别、化学体系、重量、额定容量、额定电压、型号标识、单体或电池包唯一标识，以及它对应的整车型号和市场版本。相同外壳但使用不同电芯、BMS、容量或制造地点的电池，不应在没有评估的情况下共用一个型号记录。",
+              "还要画出欧盟交易链：谁制造电池，谁组装整车，谁以自己的名称或商标投放市场，谁进口，谁负责创建、注册、维护和备份护照。不要在项目后期才用“供应商负责”代替角色判断；责任应结合实际合同、品牌、进口和投放市场安排，由合格专业人员核对。"
+            ],
+            "en": [
+              "Create master data for each battery model: manufacturer, manufacturing place and date, category, chemistry, mass, rated capacity, nominal voltage, model identifier, unit or pack identifier, and the bicycle models and market revisions that use it. Batteries sharing an enclosure but using different cells, BMS, capacity or manufacturing plants should not share a model record without review.",
+              "Then map the EU transaction chain: who manufactures the battery, assembles the bicycle, places it on the market under a name or trademark, imports it, and creates, registers, maintains and backs up the passport. Do not leave “the supplier is responsible” as the late-stage role analysis. A qualified professional should check responsibility against the actual contracts, branding, import and market-placement arrangement."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第二组：把责任与数据工作分开管理",
+            "en": "Group 2: separate legal responsibility from delegated data work"
+          },
+          "paragraphs": {
+            "zh": [
+              "欧盟委员会 2026 FAQ 说明，经核验的责任经营者可以书面授权其他经营者代表其创建或更新电池护照，例如第三方服务商、非欧盟制造商、电芯制造商或 OEM。但书面授权不会转移最终法律责任；将电池投放市场的经营者仍对合规以及护照数据负责。FAQ 还区分了护照数据的创建和更新，与向 DPP Registry 注册护照这两个环节。",
+              "因此合同至少应写明：谁提供每个字段、字段定义和单位、证据来源、更新时间、审批人、错误更正流程、服务中断时的导出与迁移、供应商更换后的数据交接、保存期限和访问控制。贸易商可以采购平台服务，却不能把责任、审查和持续维护一并外包后不再过问。"
+            ],
+            "en": [
+              "The Commission's 2026 FAQ says a verified responsible economic operator may give written authorisation to another operator to create or update the battery passport—for example a service provider, non-EU manufacturer, cell producer or OEM. Written authorisation does not transfer ultimate legal responsibility: the operator placing the battery on the market remains responsible for compliance and the data. The FAQ also distinguishes creating and updating passport data from registering the passport in the DPP Registry.",
+              "Contracts should therefore state who supplies each field, its definition and unit, the evidence source, update timing, approver, correction process, export and migration plan during service interruption, handover after a supplier change, retention period and access control. A trader can procure a platform but cannot outsource responsibility, review and continuing maintenance and then stop supervising them."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/eu-ebike-battery-passport-2027/ec-battery-passport-responsibility.jpg",
+            "sourceUrl": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en#ref-2-responsibility-for-creating-and-maintaining-the-battery-passport",
+            "alt": {
+              "zh": "欧盟委员会电池护照 FAQ 关于委托创建或更新护照与最终责任的说明",
+              "en": "European Commission battery passport FAQ explaining delegated creation or updating and ultimate responsibility"
+            },
+            "caption": {
+              "zh": "真实网页截图：欧盟委员会说明可以书面授权其他经营者处理护照数据，但投放市场的责任经营者仍承担最终责任。",
+              "en": "Live webpage screenshot: the Commission explains that another operator may be authorised in writing, while the responsible operator placing the battery on the market retains ultimate responsibility."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "第三组：按访问层级整理数据，不要先做一张公开大表",
+            "en": "Group 3: organise data by access tier instead of publishing one large table"
+          },
+          "paragraphs": {
+            "zh": [
+              "法规附件 XIII 将护照信息分成不同访问层级：公众信息；仅供公告机构、市场监管机构和欧盟委员会访问的信息；以及具备合法利益的维修、再制造、二次利用或回收等主体在相应目的下访问的信息。团队应为每个字段记录适用的电池类别、数据所有者、访问层级、是否属于型号级或单体级、静态或动态、证据文件和更新时间。",
+              "从六个业务数据包开始更容易落地：身份与责任经营者；标签和符合性；材料与组成；性能与耐久；拆解、维修、备件和安全；生命周期状态与事件。BatteryPass-Ready 2026 年 11 月的数据属性清单和数据模型可帮助团队定义字段、数据类型和代码表，但这些实施资源会更新，也不能取代法规、委员会指南及后续实施法案。"
+            ],
+            "en": [
+              "Annex XIII divides passport information into access tiers: public information; information for notified bodies, market-surveillance authorities and the Commission; and information available to actors with a legitimate interest, such as repairers, remanufacturers, second-life operators or recyclers for the relevant purposes. For each field, record the applicable battery category, owner, access tier, model- or item-level status, static or dynamic behaviour, evidence and update timing.",
+              "Six operational data packs make a practical starting point: identity and responsible operator; labels and conformity; materials and composition; performance and durability; dismantling, repair, spare parts and safety; and lifecycle status and events. BatteryPass-Ready's November 2026 attribute list and data model can help define fields, data types and code lists, but these implementation resources will evolve and do not replace the Regulation, Commission guidance or later implementing acts."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第四组：不要把“71 个字段”理解成 2027 年全部强制填写",
+            "en": "Group 4: do not treat every listed field as mandatory in February 2027"
+          },
+          "paragraphs": {
+            "zh": [
+              "欧盟委员会 FAQ 明确说明，并非每个电池从 2027 年 2 月起都必须填写所有护照字段：有些字段只适用于特定电池类型或技术场景，另一些字段对应的法律义务在当时尚未生效。委员会的数据点指南用于标识哪些字段是强制、可选、特定情形适用，或在 2027 年 2 月暂不需要填写或展示。",
+              "尤其不要为了追求“全字段完成”而编造碳足迹、再生材料、尽职调查或动态健康数据。更稳妥的矩阵是为每个字段增加四列：法律来源、对 LMT 的适用性、首次适用日期、当前证据状态。FAQ 提醒，碳足迹、再生材料和尽职调查信息有各自的适用日期，不应简单全部套用到护照上线首日。遇到尚未最终确定的访问权、格式或更新频率，应记录假设和待决项，而不是把行业建议写成已经生效的法律要求。"
+            ],
+            "en": [
+              "The Commission FAQ states that not every field is mandatory for every battery from February 2027. Some fields apply only to certain battery types or where technically relevant, while others are linked to obligations that will not yet apply. The Commission's data-point guidance identifies information that is mandatory, optional, applicable in certain circumstances or not required to be completed or displayed as of February 2027.",
+              "Do not invent carbon-footprint, recycled-material, due-diligence or dynamic health data merely to claim a complete passport. Add four columns to the field matrix: legal source, LMT applicability, first application date and current evidence status. The FAQ notes that carbon footprint, recycled content and due-diligence information have their own application dates and should not all be assumed for the first passport day. Where access rights, formats or update frequency remain unsettled, record assumptions and open decisions instead of presenting industry guidance as binding law."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/eu-ebike-battery-passport-2027/ec-battery-passport-faq.jpg",
+            "sourceUrl": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en#ref-7-data-requirements-applicability-and-language",
+            "alt": {
+              "zh": "欧盟委员会电池护照 FAQ 关于 2027 年字段适用性的说明",
+              "en": "European Commission battery passport FAQ explaining field applicability in 2027"
+            },
+            "caption": {
+              "zh": "真实网页截图：欧盟委员会说明部分字段仅适用于特定电池或技术情形，不能把所有字段都视为 2027 年 2 月统一强制。",
+              "en": "Live webpage screenshot: the Commission says some fields apply only to certain batteries or technical situations, so the entire list is not uniformly mandatory in February 2027."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "第五组：二维码、唯一标识和版本控制必须连在一起",
+            "en": "Group 5: connect the QR code, unique identifier and revision control"
+          },
+          "paragraphs": {
+            "zh": [
+              "二维码不是静态宣传链接。法规要求二维码和唯一标识符合所引用的 ISO/IEC 15459 系列标准或等效标准，并要求护照保持可访问；团队应明确标识由谁生成、何时绑定到电池、包装和数据库，换标或返工如何处理，以及扫描失败、域名迁移、服务商停运时如何保持解析。二维码印刷或雕刻后的可读性还应在量产、包装、运输磨损和售后环境中验证。",
+              "给每个数据点保留时间戳、来源、版本和审批记录。型号级数据变化时，要判断已投放市场的单体是否受影响；单体状态、维修、再制造或报废变化时，不应覆盖原始历史。先用少量真实电池完成“生成标识—创建护照—扫描—权限访问—更新—导出—停用”的端到端演练，比先采购一个平台再等待供应商填满数据更能暴露接口和责任缺口。"
+            ],
+            "en": [
+              "The QR code is not a static marketing link. The Regulation requires the QR code and unique identifier to comply with the referenced ISO/IEC 15459 series or equivalent standards and requires the passport to remain accessible. Define who creates identifiers, when they are bound to the battery, packaging and database, how relabelling or rework is handled, and how resolution survives scan failure, domain migration or provider shutdown. Verify code readability after printing or engraving through production, packaging, transport wear and after-sales conditions.",
+              "Retain a timestamp, source, revision and approval record for each data point. When model-level data change, decide whether already marketed items are affected; when unit status, repair, remanufacturing or end-of-life status changes, preserve the history instead of overwriting it. An end-to-end rehearsal with a small number of real batteries—create identifier, create passport, scan, test permissions, update, export and retire—will expose interface and ownership gaps better than buying a platform first and waiting for suppliers to populate it."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第六组：把可更换性和五年备件要求纳入产品定义",
+            "en": "Group 6: include replaceability and the five-year spare-parts rule in product definition"
+          },
+          "paragraphs": {
+            "zh": [
+              "电池护照不是 2027 年唯一需要准备的事项。法规第 11 条要求，含 LMT 电池的产品应确保电池包及其中单体在产品寿命期内可由独立专业人员拆卸和更换；替换后的兼容电池不能影响交通工具的功能、性能或安全。法规还要求相关电池作为设备备件，在该设备型号最后一台投放市场后至少供应五年，并以合理、非歧视价格提供。软件不得阻碍兼容电池或关键部件的更换。",
+              "欧盟委员会 2026 年可更换性指南说明，拆卸应能在避免损坏电池和设备的情况下安全完成；若独立专业人员需要非通用工具，也应以合理、非歧视方式获得。对电动车贸易商，这意味着产品定义阶段就要核对机械固定、连接器、密封、BMS 配对、维修工具、拆装说明、安全信息、单体服务方案、备件年限和供应商退出计划。具体设计是否满足要求仍需按最新法律文本、指南和适用标准逐项评估。"
+            ],
+            "en": [
+              "The passport is not the only 2027 preparation. Article 11 requires products incorporating LMT batteries to ensure that the pack and its individual cells are readily removable and replaceable by an independent professional during the product's lifetime; a compatible replacement must not affect the vehicle's function, performance or safety. It also requires relevant batteries to remain available as equipment spare parts for at least five years after the last unit of the equipment model is placed on the market, at a reasonable and non-discriminatory price. Software must not impede replacement with a compatible battery or key components.",
+              "The Commission's 2026 replaceability guidance says removal should be safe and avoid damage to the battery and device; non-standard tools needed by independent professionals should also be available on reasonable and non-discriminatory terms. For e-bike traders, product definition should therefore cover mechanical retention, connectors, sealing, BMS pairing, service tools, removal instructions, safety information, cell-service approach, spare-parts period and supplier-exit plan. Each design still needs assessment against the latest legal text, guidance and applicable standards."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "90 天准备计划：先做一款电池的可审计样板",
+            "en": "A 90-day plan: build one auditable battery example first"
+          },
+          "paragraphs": {
+            "zh": [
+              "第 1—30 天：选择一个计划在欧盟持续销售的电池型号，确定整车、电池和经营者角色，建立字段清单与法规来源，向电芯、电池包、BMS、整车和进口合作方发数据问卷。第 31—60 天：完成标识规则、访问层级、证据目录、授权合同、更新流程和备份迁移方案；同时做拆装与备件差距评审。第 61—90 天：用真实电池创建测试护照，完成二维码扫描、权限、数据更正、供应商交接和服务中断演练，并让合规、质量、IT、售后和进口方共同签署缺口清单。",
+              "每月跟踪六个指标：字段证据完整率、仍由邮件或表格人工维护的字段数、供应商逾期字段数、错误更正时间、扫描成功率、关键备件可供应年限。不要把“平台已购买”当作完成；更可信的完成标准是团队能够证明每个字段从哪里来、谁批准、谁能访问、何时更新，以及供应商或平台退出后如何继续使用。"
+            ],
+            "en": [
+              "Days 1–30: choose one battery model expected to remain on the EU market, define bicycle, battery and operator roles, build the field list with legal sources, and send data requests to cell, pack, BMS, bicycle and importing partners. Days 31–60: complete identifier rules, access tiers, evidence index, authorisation contract, update workflow, and backup and migration plan, while reviewing disassembly and spare-parts gaps. Days 61–90: create a test passport for a real battery, rehearse scanning, permissions, correction, supplier handover and provider interruption, and have compliance, quality, IT, after-sales and the importer sign the gap list.",
+              "Track six measures monthly: percentage of fields with evidence, number still maintained manually in email or spreadsheets, overdue supplier fields, correction time, scan success rate and years of critical-spare availability. “Platform purchased” is not completion. A stronger standard is being able to show where every field comes from, who approves it, who can access it, when it changes and how it remains usable after a supplier or platform exits."
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "EUR-Lex — Consolidated Regulation (EU) 2023/1542 on batteries and waste batteries",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/ojn"
+        },
+        {
+          "label": "European Commission — EU Digital Product Passport FAQ for Batteries",
+          "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en"
+        },
+        {
+          "label": "European Commission — 2026 guidelines on removability and replaceability of portable and LMT batteries",
+          "url": "https://environment.ec.europa.eu/document/download/17491562-50cc-443a-897f-b50848ab0a8a_en?filename=C_2026_5032_1_EN_ACT_part1_v13.pdf"
+        },
+        {
+          "label": "BatteryPass-Ready — Resources and Battery Passport Data Attribute Longlist v3.0",
+          "url": "https://thebatterypass.eu/battery-pass-ready/resources/"
+        },
+        {
+          "label": "European Commission — Guidance to support preparations for the Digital Batteries Passport",
+          "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en"
+        }
+      ]
     }
   ]
 }
