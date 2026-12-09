@@ -1287,6 +1287,151 @@
           "url": "https://single-market-economy.ec.europa.eu/news/guidance-support-preparations-digital-batteries-passport-2026-08-21_en"
         }
       ]
+    },
+    {
+      "slug": "ebike-lithium-battery-export-packaging",
+      "contentType": "supply-chain",
+      "category": {
+        "zh": "供应链 · 锂电池运输",
+        "en": "Supply chain · lithium battery transport"
+      },
+      "primaryUrl": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf?dm_t=0%2C0%2C0%2C0%2C0",
+      "publishedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "title": {
+        "zh": "电动车锂电池出口怎么准备：从 UN 38.3 到承运商交接的 7 步检查表",
+        "en": "Shipping e-bike lithium batteries: a seven-step handoff checklist from UN 38.3 to the carrier"
+      },
+      "summary": {
+        "zh": "结合 IATA 2026 锂电池指南、PHMSA 运输指南和 UNECE ADR 资料，把电动车贸易商容易遗漏的电池分类、荷电状态、包装、标签、文件与承运商确认整理成可执行的出货流程。",
+        "en": "Using IATA’s 2026 lithium-battery guidance, the PHMSA shipper guide and UNECE ADR material, this checklist turns battery classification, state of charge, packaging, marks, documents and carrier confirmation into a repeatable export handoff."
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "先说结论：不要把“能装进纸箱”当成可出运",
+            "en": "The core idea: fitting a battery in a carton does not make it ready to ship"
+          },
+          "paragraphs": {
+            "zh": [
+              "电动自行车电池出货至少同时涉及产品状态、运输方式、危险品分类、包装、标记标签、文件和承运商接受条件。IATA 的 2026 指南把锂离子电池区分为单独运输（UN 3480）、与设备同包装（UN 3481 PI 966）和装在设备内（UN 3481 PI 967），同一个电池包改成“随车”或“单独备件”后，运输路径可能完全不同。",
+              "本文是面向贸易商的出货管理方法，不是危险品合规意见。航空公司、船公司、目的国和承运商可能提出更严格的要求；正式出货前应由经过相应培训的危险品人员和承运商核对最新规则。"
+            ],
+            "en": [
+              "An e-bike battery shipment involves product state, transport mode, dangerous-goods classification, packaging, marks and labels, documents and carrier acceptance. IATA’s 2026 guidance distinguishes batteries shipped alone (UN 3480), packed with equipment (UN 3481 PI 966) and contained in equipment (UN 3481 PI 967). Turning the same pack into a spare part or shipping it with the bicycle can change the entire transport path.",
+              "This is a trader’s shipping-control method, not dangerous-goods legal advice. Airlines, ocean carriers, destination countries and individual forwarders may impose stricter conditions; a trained dangerous-goods professional and the carrier should confirm the current rules before release."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第 1 步：先画出电池和运输方式的分类矩阵",
+            "en": "Step 1: build a classification matrix for the battery and transport mode"
+          },
+          "paragraphs": {
+            "zh": [
+              "为每个 SKU 记录：电芯和电池包 Wh、是否单独运输、是否与自行车同包装、是否已安装、计划走空运/海运/公路、目的国以及是否属于损坏、缺陷或召回电池。IATA 2026 流程图以 UN 38.3 测试为入口，并进一步按 Wh、包装关系和运输限制分流。不要让销售用“普通电池”或“配件”代替这些字段。",
+              "矩阵的输出应是一个明确的运输状态，例如“UN 3481 / PI 966 / Section II / 待承运商确认”，而不是一句“物流说可以”。任何损坏、膨胀、渗漏、过热或召回电池都应暂停常规出货，升级给危险品人员处理。"
+            ],
+            "en": [
+              "For each SKU, record cell and battery Wh, whether it ships alone, packed with the bicycle or installed, the planned air/ocean/road mode, destination country and whether it is damaged, defective or recalled. IATA’s 2026 flowchart starts with UN 38.3 testing and then branches by Wh, packing relationship and transport restrictions. Sales should not replace these fields with “normal battery” or “accessory.”",
+              "The matrix should produce a defined status such as “UN 3481 / PI 966 / Section II / carrier confirmation pending,” rather than “logistics said it is okay.” Damaged, swollen, leaking, overheated or recalled batteries should be held and escalated to dangerous-goods personnel."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/ebike-lithium-battery-export-packaging/iata-classification-10.jpg",
+            "sourceUrl": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf?dm_t=0%2C0%2C0%2C0%2C0#page=10",
+            "alt": {
+              "zh": "IATA 2026 锂离子电池分类流程图，展示 UN 3480、UN 3481、Wh 和包装关系",
+              "en": "IATA 2026 lithium-ion battery classification flowchart showing UN 3480, UN 3481, Wh and packing relationships"
+            },
+            "caption": {
+              "zh": "真实官方指南截图：IATA 按 UN 38.3、Wh、是否与设备同包装等条件分流运输路径。",
+              "en": "Real official-guidance screenshot: IATA branches the transport path by UN 38.3, Wh and whether the battery is packed with or contained in equipment."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "第 2—4 步：把测试、荷电状态和包装证据锁在同一批次",
+            "en": "Steps 2–4: tie testing, state of charge and packaging evidence to one batch"
+          },
+          "paragraphs": {
+            "zh": [
+              "向电池供应商索取与具体型号对应的 UN 38.3 test summary，并核对型号、版本和制造商是否一致。IATA 指南对单独运输的锂离子电池要求荷电状态（SoC）不超过额定容量的 30%，但适用的包装说明、例外和承运商政策仍需逐票确认。不要把“工厂说已放电”当作证据，要求记录测量方法、时间和批次。",
+              "包装检查至少包括：防止短路、内包装固定和绝缘、外箱强度、适用的 UN 规格包装、净重/件数、跌落或振动后的外观，以及是否存在与其他危险品混装的限制。将包装照片、称重记录、标签模板和装箱单版本放进同一票货的证据文件夹。"
+            ],
+            "en": [
+              "Request the UN 38.3 test summary tied to the exact battery model and check that the model, revision and manufacturer match. IATA’s guidance limits the state of charge (SoC) for lithium-ion batteries shipped alone to no more than 30% of rated capacity, but the applicable packing instruction, exceptions and carrier policy still need shipment-specific confirmation. “The factory says it is discharged” is not evidence; record the measurement method, time and batch.",
+              "Packaging checks should cover short-circuit prevention, secured and insulated inner packaging, outer-carton strength, applicable UN specification packaging, net mass and quantity, post-drop or vibration appearance, and restrictions on combining with other dangerous goods. Put package photographs, weighing records, label templates and packing-list revisions in one shipment evidence folder."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "第 5—7 步：标签、文件和承运商确认要形成闭环",
+            "en": "Steps 5–7: close the loop on marks, documents and carrier acceptance"
+          },
+          "paragraphs": {
+            "zh": [
+              "标签不能只由美工按旧模板复制。根据分类矩阵确认 UN 编号、9 类危险品标签、锂电池标记、Cargo Aircraft Only（如适用）和方向箭头等要求，再让承运商或货代确认格式和语言。IATA 2026 指南明确，单独运输的 UN 3480 锂离子电池不得作为客机货物运输，相关包装需要 Cargo Aircraft Only 标识；这不是所有电池和运输方式都可直接套用的营销结论。",
+              "出货前设置三个放行点：危险品资料齐全、承运商书面接受、仓库实物与文件一致。把航空运单/海运提单、危险品申报、装箱单、商业发票、测试摘要、包装照片和异常处理联系人绑定到 shipment ID。任何一个放行点缺失，就把状态设为 hold，而不是让业务先发货再补文件。"
+            ],
+            "en": [
+              "Labels should not be copied from an old artwork file. Use the classification matrix to confirm the UN number, Class 9 label, lithium-battery mark, Cargo Aircraft Only label where applicable and orientation arrows, then have the carrier or forwarder confirm the format and language. IATA’s 2026 guidance states that standalone UN 3480 lithium-ion batteries are forbidden as cargo on passenger aircraft and that relevant packages must carry a Cargo Aircraft Only label; this is not a blanket conclusion for every battery or mode.",
+              "Set three release gates: dangerous-goods data complete, carrier acceptance in writing and warehouse contents matching the documents. Bind the air waybill or bill of lading, dangerous-goods declaration, packing list, commercial invoice, test summary, package photos and escalation contact to the shipment ID. If any gate is missing, mark the shipment hold instead of shipping first and fixing documents later."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/ebike-lithium-battery-export-packaging/iata-prohibitions-16.jpg",
+            "sourceUrl": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf?dm_t=0%2C0%2C0%2C0%2C0#page=16",
+            "alt": {
+              "zh": "IATA 2026 指南关于客机货运禁运、Cargo Aircraft Only 和 30% SoC 的页面",
+              "en": "IATA 2026 guidance page on passenger-aircraft prohibitions, Cargo Aircraft Only and 30% SoC"
+            },
+            "caption": {
+              "zh": "真实官方指南截图：IATA 说明单独运输电池的客机限制、Cargo Aircraft Only 和 SoC 要求。",
+              "en": "Real official-guidance screenshot: IATA explains passenger-aircraft restrictions, Cargo Aircraft Only and SoC requirements for standalone batteries."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "给电动车贸易商：出货前 15 分钟检查表",
+            "en": "For e-bike traders: a 15-minute pre-release checklist"
+          },
+          "paragraphs": {
+            "zh": [
+              "逐票确认七项：①型号、批次和序列号；②UN 38.3 测试摘要；③运输方式与 UN 分类；④SoC 记录；⑤包装和短路防护照片；⑥标签、危险品申报和装箱/商业文件；⑦承运商书面接受与异常联系人。把每项设为“已证实/待补/不适用”，并记录证据链接或文件名。",
+              "建立三个指标：一次放行率、承运商退件原因占比、从异常发现到纠正完成的小时数。指标的目的不是追求 100% 快速出货，而是找出最常丢失的字段、最常变更的供应商资料和最容易在仓库被改动的包装步骤。"
+            ],
+            "en": [
+              "Confirm seven items for every shipment: (1) model, batch and serial range; (2) UN 38.3 test summary; (3) transport mode and UN classification; (4) SoC record; (5) packaging and short-circuit-protection photos; (6) marks, dangerous-goods declaration, packing and commercial documents; and (7) written carrier acceptance and an escalation contact. Mark each as proven, pending or not applicable, with an evidence link or file name.",
+              "Track three measures: first-pass release rate, share of carrier rejection reasons and hours from incident discovery to correction. The aim is not simply faster release; it is to identify the fields most often missing, supplier data that changes most often and packaging steps most likely to be altered in the warehouse."
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "IATA — Battery Guidance Document, revised for the 2026 Regulations",
+          "url": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf?dm_t=0%2C0%2C0%2C0%2C0"
+        },
+        {
+          "label": "PHMSA — Lithium Battery Guide for Shippers, updated October 2024",
+          "url": "https://www.phmsa.dot.gov/regulatory-compliance/phmsa-guidance/lithium-battery-guide-shippers"
+        },
+        {
+          "label": "PHMSA — Transporting Lithium Batteries and UN 38.3 test summaries",
+          "url": "https://www.phmsa.dot.gov/lithiumbatteries"
+        },
+        {
+          "label": "UNECE — ADR 2025 files and dangerous-goods road transport",
+          "url": "https://unece.org/adr-2025-files"
+        }
+      ]
     }
   ]
 }
