@@ -1432,6 +1432,155 @@
           "url": "https://unece.org/adr-2025-files"
         }
       ]
+    },
+    {
+      "slug": "ebike-trade-show-follow-up",
+      "contentType": "marketing",
+      "category": {
+        "zh": "营销 · 展会获客",
+        "en": "Marketing · trade-show lead follow-up"
+      },
+      "primaryUrl": "https://www.business.gov.uk/export-from-uk/learn/categories/prepare-sell-new-country/finding-customers-and-marketing-events/how-prepare-trade-show-exhibitor/?fullTranscript=true",
+      "publishedAt": "2026-12-11",
+      "verifiedAt": "2026-12-11",
+      "title": {
+        "zh": "电动车贸易商参加展会后怎么跟进：72 小时线索分级与邮件节奏",
+        "en": "After an e-bike trade show: a 72-hour lead triage and follow-up sequence"
+      },
+      "summary": {
+        "zh": "综合英国商务与贸易部、美国商务部国际贸易署和 HubSpot 展会营销指南，把电动车贸易商展后最容易拖延的线索记录、分级、个性化跟进和复盘，整理成 72 小时执行节奏与可衡量指标。",
+        "en": "Drawing on UK Department for Business and Trade guidance, U.S. Commercial Service material and a HubSpot event-marketing guide, this playbook turns post-show lead capture, triage, personalised outreach and review into a 72-hour sequence with measurable metrics for e-bike traders."
+      },
+      "sections": [
+        {
+          "heading": {
+            "zh": "先说结论：展会 ROI 取决于离场后的第一轮动作",
+            "en": "The core idea: trade-show ROI is decided by the first actions after the show"
+          },
+          "paragraphs": {
+            "zh": [
+              "英国商务与贸易部建议，展会结束后要尽快把新联系人录入 CRM 并跟进；美国商务部国际贸易署也把“follow up and follow through”列为展会成功的关键。对电动车贸易商来说，名片数量不是结果，能够把对话转成明确车型、市场、采购时间和下一步会议，才是可管理的销售资产。",
+              "以下节奏适合经销商、进口商和车队客户混在一起的展会线索。它不是统一行业标准，而是把官方建议转成一个可测试的工作流；不同展会、国家和销售周期应自行调整。"
+            ],
+            "en": [
+              "The UK Department for Business and Trade advises exhibitors to put new contacts into a CRM and follow up quickly; the U.S. Commercial Service similarly calls for exhibitors to follow up and follow through. For an e-bike trader, badge count is not the outcome. The managed asset is a conversation converted into a defined model, market, buying horizon and next meeting.",
+              "The sequence below fits events where distributors, importers and fleet buyers are mixed together. It is a practical workflow derived from the guidance, not a universal industry standard; adapt it to the event, country and sales cycle."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/ebike-trade-show-follow-up/tradegov-72h-60.jpg",
+            "sourceUrl": "https://www.trade.gov/sites/default/files/2025-12/CES%202026%20Webinar.pdf#page=60",
+            "alt": {
+              "zh": "美国商务部国际贸易署展会最佳实践页面，包含 24 至 72 小时个性化跟进建议",
+              "en": "U.S. Commercial Service trade-show best-practices page recommending personalised follow-up within 24 to 72 hours"
+            },
+            "caption": {
+              "zh": "真实官方资料截图：美国商务部国际贸易署把 24—72 小时个性化跟进列为展会步骤。",
+              "en": "Real official-material screenshot: the U.S. Commercial Service lists personalised outreach within 24–72 hours as a trade-show step."
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "展会当天：只记录 5 个能触发下一步的字段",
+            "en": "At the show: capture five fields that trigger a next step"
+          },
+          "paragraphs": {
+            "zh": [
+              "每个联系人至少记录：①角色（品牌方、经销商、进口商、车队或媒体）；②目标市场和渠道；③感兴趣的车型或配置；④采购时间窗与预估数量级；⑤对方明确同意的下一步（报价、样车、视频会议、资料包或暂不跟进）。把“很有兴趣”改写成对方原话或可验证事实，避免销售团队回到办公室后只能凭记忆猜测。",
+              "在电动车展会上，额外记录电池容量、认证/标签问题、备件和售后能力等约束。这样后续邮件可以围绕客户问题，而不是把全目录群发给所有人。"
+            ],
+            "en": [
+              "For each contact, capture at least: (1) role—brand, distributor, importer, fleet or media; (2) target market and channel; (3) model or configuration of interest; (4) buying window and rough volume; and (5) a next step the person explicitly accepted—quote, sample, video call, data pack or no follow-up for now. Replace “very interested” with the buyer’s words or a verifiable fact so the team does not rely on memory later.",
+              "At an e-bike show, also note constraints around battery capacity, certification or labels, spare parts and service capability. The follow-up can then address the buyer’s problem instead of sending a full catalogue to everyone."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "0—24 小时：去重、分级、发第一封有上下文的邮件",
+            "en": "0–24 hours: deduplicate, triage and send a contextual first email"
+          },
+          "paragraphs": {
+            "zh": [
+              "回到办公室后先去重并补齐公司网站、国家、职位和展位对话，再按“下一步价值 × 紧迫度 × 证据完整度”分成 A/B/C 三档。A 档是有明确车型和时间窗、同意下一步的人；B 档是需求方向清楚但时间或数量待确认；C 档只有泛泛交流或订阅意愿。分级是工作排序，不是对客户价值的永久判断。",
+              "A 档在 24 小时内发一封 100—150 字的短邮件：提到现场对话、复述一个需求、只附一个相关资料，并给出两个可选时间。B 档发送一封可回复的问题邮件，补齐市场、车型和时间窗；C 档进入有频率的行业内容跟进，不要伪装成热客户。"
+            ],
+            "en": [
+              "Back at the office, deduplicate contacts and add company website, country, role and booth notes. Then sort them into A, B and C using next-step value, urgency and evidence completeness. A means a defined model and buying window plus an agreed next step; B means a clear direction but missing timing or volume; C means a general conversation or content interest. This is a work queue, not a permanent judgement of account value.",
+              "For A leads, send a 100–150-word email within 24 hours: mention the conversation, restate one need, attach one relevant asset and offer two meeting times. For B leads, ask a short set of questions about market, model and timing. Put C leads into a measured industry-content sequence rather than pretending they are hot opportunities."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "zh": "24—72 小时：把“发资料”换成一个可验证的微承诺",
+            "en": "24–72 hours: replace “send information” with a verifiable micro-commitment"
+          },
+          "paragraphs": {
+            "zh": [
+              "第二次触达不要只问“有没有看到邮件”。给客户一个低摩擦选择：确认一款车型的目标市场、选择样车配置、安排 20 分钟规格会议、提供经销商资料包，或明确暂缓。每个选择都应该在 CRM 中形成可记录的结果，而不是停留在“已跟进”。",
+              "如果对方没有回复，第三天发送一封关闭式邮件：说明你将暂时把线索放回常规内容列表，并保留一个重新联系入口。这比连续群发催促更容易保护品牌和发送信誉。对跨时区客户，记录发送时区和下一次联系窗口。"
+            ],
+            "en": [
+              "The second touch should not ask only whether the message was seen. Offer a low-friction choice: confirm the target market for one model, choose a sample configuration, book a 20-minute specification call, receive a dealer pack or pause the conversation. Each choice should create a recordable CRM outcome instead of “followed up.”",
+              "If there is no response, send a close-the-loop note on day three: explain that the lead will return to the normal content list for now and leave one route to reconnect. This protects the brand and sending reputation better than repeated generic nudges. Record the recipient’s time zone and the next contact window."
+            ]
+          },
+          "image": {
+            "kind": "screenshot",
+            "src": "../../assets/images/articles/ebike-trade-show-follow-up/hubspot-follow-up-34.jpg",
+            "sourceUrl": "https://www.hubspot.com/hs-fs/hub/53/file-13222026.pdf/reinvent-event-marketing-for-higher-roi.pdf#page=34",
+            "alt": {
+              "zh": "HubSpot 展会营销指南关于收集反馈和跟进线索的页面",
+              "en": "HubSpot event-marketing guide page on collecting feedback and following up with leads"
+            },
+            "caption": {
+              "zh": "真实公开指南截图：HubSpot 建议结合展会笔记尽快联系线索，并持续收集反馈。",
+              "en": "Real public-guide screenshot: HubSpot recommends using show notes for prompt lead contact and continuing to collect feedback."
+            },
+            "credit": {
+              "zh": "图片来源：HubSpot《Reinvent Your Event Marketing for Higher ROI》公开 PDF",
+              "en": "Image credit: HubSpot, public PDF “Reinvent Your Event Marketing for Higher ROI”"
+            }
+          }
+        },
+        {
+          "heading": {
+            "zh": "复盘：用 4 个指标判断展会是否值得再去",
+            "en": "Review: use four measures to decide whether the show is worth repeating"
+          },
+          "paragraphs": {
+            "zh": [
+              "展会结束 7—14 天后复盘四项：有效联系人率（完成关键字段的联系人/总联系人）、24 小时触达率、下一步承诺率（明确会议/样车/报价等结果/有效联系人）和 30 天机会率（进入报价或样品阶段的账户/有效联系人）。这些是团队管理指标，不是承诺的行业基准。",
+              "按国家、角色、车型和来源渠道拆分指标，找出真正产生对话的展位话术和资料。下一场展会只保留能改善一个指标的实验，例如把电池资料包从“全套 PDF”改成一页规格表，或把收集表从 15 个字段缩到现场能完成的 5 个字段。"
+            ],
+            "en": [
+              "Review four measures 7–14 days after the show: usable-contact rate (contacts with the key fields completed divided by all contacts), 24-hour contact rate, next-step commitment rate (a defined meeting, sample or quote divided by usable contacts) and 30-day opportunity rate (accounts entering quote or sample stage divided by usable contacts). These are management measures, not promised industry benchmarks.",
+              "Break the metrics down by country, role, model and acquisition source to find which booth conversations and assets create real dialogue. For the next show, keep only experiments that can improve one measure—for example, replace a full battery PDF bundle with a one-page specification sheet, or reduce the capture form from 15 fields to the five that can be completed on the floor."
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "UK Department for Business and Trade — How to prepare for a trade show as an exhibitor",
+          "url": "https://www.business.gov.uk/export-from-uk/learn/categories/prepare-sell-new-country/finding-customers-and-marketing-events/how-prepare-trade-show-exhibitor/?fullTranscript=true"
+        },
+        {
+          "label": "U.S. Commercial Service — Trade Show Best Practices, CES 2026 webinar",
+          "url": "https://www.trade.gov/sites/default/files/2025-12/CES%202026%20Webinar.pdf"
+        },
+        {
+          "label": "U.S. International Trade Administration — Tips for Trade Show Success: Part III",
+          "url": "https://www.trade.gov/feature-article/tips-trade-show-success-part-iii"
+        },
+        {
+          "label": "HubSpot — Reinvent Your Event Marketing for Higher ROI",
+          "url": "https://www.hubspot.com/hs-fs/hub/53/file-13222026.pdf/reinvent-event-marketing-for-higher-roi.pdf"
+        }
+      ]
     }
   ]
 }
