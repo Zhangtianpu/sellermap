@@ -1648,5 +1648,60 @@
         { "label": "FDNY Smart — Safety Tips for Devices with Lithium-Ion Batteries", "url": "https://www.fdnysmart.org/wp-content/uploads/2021/12/FDNY-Lithium-Ion-batteries-060321-05.pdf" }
       ]
     }
+    ,{
+      "slug": "ebike-incoterms-quotation",
+      "contentType": "supply-chain",
+      "category": { "zh": "电动自行车 B2B · 报价与物流", "en": "E-bike B2B · quoting and logistics" },
+      "publishedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "primaryUrl": "https://iccwbo.org/business-solutions/incoterms-rules/",
+      "title": { "zh": "电动车出口报价别只写 FOB：用 Incoterms 2020 写清费用、风险和文件", "en": "Beyond FOB: using Incoterms 2020 to make e-bike quotes explicit" },
+      "summary": { "zh": "结合 ICC 和美国商务部资料，给电动车贸易商一套报价前核对费用、风险、保险、清关和交付地点的实操框架。", "en": "A practical framework based on ICC and U.S. trade guidance for checking costs, risk, insurance, customs and named places before quoting e-bikes." },
+      "sections": [
+        {
+          "heading": { "zh": "Incoterms 不是运费报价的同义词", "en": "Incoterms are not a freight quote" },
+          "paragraphs": {
+            "zh": ["ICC 将 Incoterms 2020 定义为分配买卖双方责任、成本和风险的 11 条规则；美国商务部也说明它们会界定运输、保险、单证和清关责任。报价中的“FOB”或“DAP”必须和具体地点、运输方式、服务范围一起出现，不能当作模糊的总价标签。本文是内部报价清单，不是法律意见；电池运输、税费、产品合规和保险仍需按目标市场单独确认。"],
+            "en": ["ICC defines Incoterms 2020 as 11 rules allocating responsibilities, costs and risks between buyers and sellers; the U.S. Commercial Service also explains their role in transport, insurance, documents and customs. “FOB” or “DAP” in an e-bike quote must be paired with a named place, transport mode and service scope. This is an operating checklist, not legal advice; battery transport, taxes, compliance and insurance still need market-specific confirmation."]
+          },
+          "image": { "kind": "screenshot", "src": "../../assets/images/articles/ebike-incoterms-quotation/icc-wallchart-1.jpg", "sourceUrl": "https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf", "alt": { "zh": "ICC Incoterms 2020 费用与风险分配图", "en": "ICC Incoterms 2020 transport obligations, costs and risks chart" }, "caption": { "zh": "官方资料截图：ICC 用颜色区分卖方、买方和共享的运输责任、费用与风险。", "en": "Official-source screenshot: ICC uses colors to show seller, buyer and shared transport obligations, costs and risks." } }
+        },
+        {
+          "heading": { "zh": "先选运输方式，再选规则", "en": "Choose the transport mode before the rule" },
+          "paragraphs": {
+            "zh": ["美国商务部将 11 条规则分为适用于任何运输方式的 7 条，以及只适用于海运和内河运输的 4 条。整车、配件和电池可能走不同线路，报价应先写清海运整柜、拼箱、铁路、卡车还是多式联运，再决定 FCA、CPT、CIP、DAP 等规则。把空运或多式联运写成 FOB，容易让双方误解交付点。"],
+            "en": ["The U.S. Commercial Service groups the 11 rules into seven for any transport mode and four for sea or inland-waterway transport. Complete bikes, parts and batteries may move on different routes, so state whether the quote covers a container, LCL, rail, truck or multimodal move before selecting FCA, CPT, CIP or DAP. Using FOB for an air or multimodal shipment can create different interpretations of delivery."]
+          },
+          "image": { "kind": "screenshot", "src": "../../assets/images/articles/ebike-incoterms-quotation/trade-overview-4.jpg", "sourceUrl": "https://www.trade.gov/print/pdf/node/79", "alt": { "zh": "美国商务部 Know Your Incoterms 官方资料", "en": "U.S. Commercial Service Know Your Incoterms guidance" }, "caption": { "zh": "官方资料截图：美国商务部列出 Incoterms 2020 的运输方式分类和规则。", "en": "Official-source screenshot: the U.S. Commercial Service lists Incoterms 2020 by transport mode." } }
+        },
+        {
+          "heading": { "zh": "把一条报价拆成五个字段", "en": "Break each quote into five fields" },
+          "paragraphs": {
+            "zh": ["报价模板固定五列：规则和完整地点，例如“DAP Rotterdam warehouse, Incoterms 2020”；风险何时转移；卖方承担到哪里、买方从哪里接手；包含和不包含的费用；卖方要提供的运输和清关文件。ICC 分配责任，但不会替你填写码头费、目的港操作费、仓储、查验、关税或增值税。", "电动车报价还应单独列出电池和危险品相关的承运人限制、包装或文件要求，并注明是否包含在价格中。不要用“包税包清关”替代对进口商身份、授权和税费承担方的确认。"],
+            "en": ["Use five fixed fields: the rule and full named place; when risk transfers; how far the seller pays and where the buyer takes over; included and excluded charges; and the transport and customs documents supplied. Incoterms allocate responsibilities but do not fill in terminal fees, destination handling, storage, inspection, duties or VAT. For e-bikes, list carrier restrictions and packaging or document requirements for batteries separately and state whether each is included."]
+          }
+        },
+        {
+          "heading": { "zh": "C 规则和 D 规则：目的地费用不等于目的地风险", "en": "C rules and D rules: destination cost is not destination risk" },
+          "paragraphs": {
+            "zh": ["ICC 对 C 规则的说明强调：卖方可能支付到目的地的运费，但交付和风险转移仍发生在装运地或交给承运人时。DAP、DPU、DDP 则把卖方的交付责任延伸到目的地，但在卸货、进口清关和税费上并不相同。销售、货代和财务应共同确认风险点，并把保险责任、索赔时限和单证交付写入合同附件。"],
+            "en": ["ICC’s explanation of the C rules distinguishes destination freight from risk: the seller may pay carriage to the destination while delivery and risk transfer occur at shipment or when goods are handed to the carrier. DAP, DPU and DDP extend delivery obligations to the destination but differ on unloading, import clearance and duties. Have sales, the forwarder and finance confirm the risk point, then put insurance, claim timing and document delivery in the contract annex."]
+          }
+        },
+        {
+          "heading": { "zh": "出价前的 8 项检查清单", "en": "An eight-point pre-quote checklist" },
+          "paragraphs": {
+            "zh": ["逐项确认：运输方式；完整交付地点；电池和整车是否分批；出口清关责任；进口商和税费承担方；保险购买方和最低保障；目的港费用是否排除；需要交付的商业发票、装箱单、提单和合规文件。任何一项不确定，就在报价中列为假设和待确认项。"],
+            "en": ["Confirm: transport mode; full named place; whether batteries and bikes move separately; export-clearance responsibility; importer and duty payer; who buys insurance and the minimum cover; excluded destination charges; and the commercial invoice, packing list, bill of lading and compliance documents to be delivered. If any item is unknown, state it as an assumption or open item in the quote."]
+          }
+        }
+      ],
+      "sources": [
+        { "label": "International Chamber of Commerce — Incoterms rules", "url": "https://iccwbo.org/business-solutions/incoterms-rules/" },
+        { "label": "ICC Academy — Incoterms 2020 Wallchart", "url": "https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf" },
+        { "label": "U.S. Commercial Service — Know Your Incoterms", "url": "https://www.trade.gov/know-your-incoterms" },
+        { "label": "U.S. Commercial Service — printable guide", "url": "https://www.trade.gov/print/pdf/node/79" }
+      ]
+    }
   ]
 }
